@@ -4,8 +4,8 @@ Welcome to our team's Development Workflow Wiki! This guide is designed to stand
 
 ## Contents
 
-- [Naming Conventions](#Naming-Conventions)
-- [Creating Pull Requests](#creating-pull-requests)
-- [Review Process](#review-process)
+- [Naming Conventions](Naming-Conventions)
+- [Creating Pull Requests](Creating-Pull-Requests)
+- [Review Process](Review-Process)
 
 We encourage all team members to contribute to the Wiki, ensuring it remains up-to-date and reflective of our best practices.
