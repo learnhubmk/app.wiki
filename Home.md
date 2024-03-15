@@ -5,6 +5,7 @@ Welcome to our team's Development Workflow Wiki! This guide is designed to stand
 ## Contents
 
 - [Naming Conventions](Naming-Conventions)
+- [Final Checks Before PR Creation](Final-Checks-Before-PR-Creation)
 - [Creating Pull Requests](Creating-Pull-Requests)
 - [Review Process](Review-Process)
 - [Working with GitHub Projects](Working-with-GitHub-Projects)
