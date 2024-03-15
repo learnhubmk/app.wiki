@@ -4,9 +4,9 @@ To maintain consistency and readability across our codebase, we've established t
 
 ## Branch Naming
 
-- **Feature Branches**: `feature/<feature-name>` e.g. `feature/homepage-design`
-- **Bugfix Branches**: `bugfix/<bug-description>` e.g. `bugfix/homepage-styles-mobile`
-- **Hotfix Branches**: `hotfix/<hotfix-description>` e.g. `hotfix/homepage-styles-import`
+- **Feature Branches**: `<ticket-number>-fe/be-<ticket-title>` e.g. `44-fe-homepage-design`
+- **Bugfix Branches**: `bugfix/<ticket-number>-fe/be-<bug-description>` e.g. `bugfix/44-fe-homepage-styles-mobile`
+- **Hotfix Branches**: `hotfix/<ticket-number>-fe/be-<hotfix-description>` e.g. `hotfix/44-fe-homepage-styles-import`
 
 ## Pull Request Naming
 
@@ -15,4 +15,5 @@ To maintain consistency and readability across our codebase, we've established t
 ## Commit Messages
 
 - Write commit messages that clearly describe the change, using the imperative mood: "Add styles for the home page".
+- Please always describe your changes instead of writing 'fix' or 'updated button' etc., e.g., 'Updated styles for the Save profile button', or 'Fixed navbar responsiveness on mobile devices'.
 
