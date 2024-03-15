@@ -14,3 +14,8 @@ Our PR review process ensures we maintain high code quality and adhere to our co
 
 - When reviewing PRs, provide constructive and respectful feedback.
 - Encourage questions and discussions to foster a collaborative environment.
+
+## Resolving Review Comments
+
+- After pushing your changes for resolving a received comment on your PR from the reviewers, you should use the `Resolve Conversation` option.
+
