@@ -4,3 +4,4 @@
 ## [Final Checks Before PR Creation](Final-Checks-Before-PR-Creation)
 ## [Creating Pull Requests](Creating-Pull-Requests)
 ## [Review Process](Review-Process)
+## [Known Bugs](Known-Bugs)
