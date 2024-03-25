@@ -14,7 +14,7 @@ The following conventions have been established to maintain readability and cons
 
 ## Commit Messages
 
-Clearly describe the change in **3 or more words**, using the imperative mood
+Clearly describe the change in **3 or more words**, using the imperative mood.
 - "add" -> "added homepage styles".
 - "fix" -> "fixed navigation layout"
 - "update" -> "updated profile button styles"
