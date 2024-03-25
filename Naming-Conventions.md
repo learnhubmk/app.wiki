@@ -1,19 +1,22 @@
 # Naming Conventions
 
-To maintain consistency and readability across our codebase, we've established the following naming conventions:
+The following conventions have been established to maintain readability and consistency across the codebase.
 
 ## Branch Naming
 
-- **Feature Branches**: `<ticket-number>-fe/be-<ticket-title>` e.g. `44-fe-homepage-design`
-- **Bugfix Branches**: `bugfix/<ticket-number>-fe/be-<bug-description>` e.g. `bugfix/44-fe-homepage-styles-mobile`
-- **Hotfix Branches**: `hotfix/<ticket-number>-fe/be-<hotfix-description>` e.g. `hotfix/44-fe-homepage-styles-import`
+- **Feature Branches**: `feature/#<ticket-number>-<ticket-title>` e.g. `feature/#44-homepage-design`
+- **Release Branches**: `release/<release-version>-<release-name>` e.g. `release/1.0.0-alpha`
 
 ## Pull Request Naming
 
-- Start with the type of work (Feature/Bugfix/Hotfix), followed by a concise description: e.g., "Feature: Add design styles for the home page".
+- **Feature Branches**: `#<ticket-number>-<request summary>` e.g. `#44 Updated default theme`
+- **Release Branches**: `Release: <release-version>-<release-name>` e.g. `Release: 1.0.0-alpha`
+
+> If a Pull Request affects multiple tickets, add all ticket numbers in sequential order e.g. `#33 #44 #45 #62` 
 
 ## Commit Messages
 
-- Write commit messages that clearly describe the change, using the imperative mood: "Add styles for the home page".
-- Please always describe your changes instead of writing 'fix' or 'updated button' etc., e.g., 'Updated styles for the Save profile button', or 'Fixed navbar responsiveness on mobile devices'.
-
+Clearly describe the change in **3 or more words**, using the imperative mood
+- "add" -> "added homepage styles".
+- "fix" -> "fixed navigation layout"
+- "update" -> "updated profile button styles"
