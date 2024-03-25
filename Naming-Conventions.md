@@ -1,5 +1,3 @@
-# Naming Conventions
-
 The following conventions have been established to maintain readability and consistency across the codebase.
 
 ## Branch Naming
