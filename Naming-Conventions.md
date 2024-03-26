@@ -3,8 +3,8 @@ The following conventions have been established to maintain readability and cons
 ## Branch Structure
 - `main` - represents state of `production environment` - protected 
 - `development` - represents state of `staging environment` - protected
-- `release/---` - represents state of `local environment` prepared for next release cycle
-- `feature/---` - represents state of `local environment`
+- `release/*` - represents state of `local environment` prepared for next release cycle
+- `feature/*` - represents state of `local environment`
 
 ## Branch Naming
 
