@@ -16,7 +16,8 @@ The following conventions have been established to maintain readability and cons
 - **Release Branches**: `Release: <release-version>-<release-name>` e.g. `Release: 1.0.0-alpha`
 
 > If a Pull Request affects multiple tickets, add all ticket numbers in sequential order e.g. `#33 #44 #45 #62`
-Read more about [Pull Requests](../Creating-Pull-Requests)
+
+Read more about creating [Pull Requests](../wiki/Creating-Pull-Requests).
 
 ## Commit Messages
 
