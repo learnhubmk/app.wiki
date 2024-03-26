@@ -2,6 +2,11 @@
 
 Creating clear and detailed PRs is essential for efficient review and collaboration. Here are our guidelines:
 
+## Workflow
+
+1. `feature branch` -> `development`
+2. `development` -> `main`
+
 ## Description
 
 - Provide a detailed description of the changes, including the 'why' and 'how'.
