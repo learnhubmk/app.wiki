@@ -18,6 +18,7 @@ The following conventions have been established to maintain readability and cons
 > If a Pull Request affects multiple tickets, add all ticket numbers in sequential order e.g. `#33 #44 #45 #62`
 
 Read more about creating [Pull Requests](../wiki/Creating-Pull-Requests).
+Make sure to do [Final Checks before PR Creation](../wiki/Final-Checks-Before-PR-Creation)
 
 ## Commit Messages
 
