@@ -4,7 +4,8 @@ Creating clear and detailed PRs is essential for efficient review and collaborat
 
 ## Workflow
 
-1. `feature branch` -> `development`
+1. `feature/*` -> `release/*`
+2. `release/*` -> `development`
 2. `development` -> `main`
 
 ## Description
