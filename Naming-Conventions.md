@@ -1,5 +1,10 @@
 The following conventions have been established to maintain readability and consistency across the codebase.
 
+## Branch Structure
+- `main` - protected - represents state of `production environment`
+- `development` - protected - represents state of `staging environment`
+- `feature/---` - represents state of `local environment`
+
 ## Branch Naming
 
 - **Feature Branches**: `feature/#<ticket-number>-<ticket-title>` e.g. `feature/#44-homepage-design`
