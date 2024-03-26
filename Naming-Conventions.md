@@ -1,8 +1,8 @@
 The following conventions have been established to maintain readability and consistency across the codebase.
 
 ## Branch Structure
-- `main` - protected - represents state of `production environment`
-- `development` - protected - represents state of `staging environment`
+- `main` - represents state of `production environment` - protected 
+- `development` - represents state of `staging environment` - protected
 - `release/---` - represents state of `local environment` prepared for next release cycle
 - `feature/---` - represents state of `local environment`
 
