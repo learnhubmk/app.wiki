@@ -13,6 +13,7 @@ Creating clear and detailed PRs is essential for efficient review and collaborat
 
 ## Tagging Reviewers
 
+- Assign yourself as the Reviewee.
 - Tag the mentors to review your changes, considering FE or BE mentors.
 
 ## Additional info
