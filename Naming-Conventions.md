@@ -15,7 +15,8 @@ The following conventions have been established to maintain readability and cons
 - **Feature Branches**: `#<ticket-number>-<request summary>` e.g. `#44 Updated default theme`
 - **Release Branches**: `Release: <release-version>-<release-name>` e.g. `Release: 1.0.0-alpha`
 
-> If a Pull Request affects multiple tickets, add all ticket numbers in sequential order e.g. `#33 #44 #45 #62` 
+> If a Pull Request affects multiple tickets, add all ticket numbers in sequential order e.g. `#33 #44 #45 #62`
+Read more about [Pull Requests](../Creating-Pull-Requests)
 
 ## Commit Messages
 
